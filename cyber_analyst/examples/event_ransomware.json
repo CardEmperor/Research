@@ -1,0 +1,13 @@
+{
+  "_note": "Illustrative event for teaching. Replace with the insured's own figures.",
+  "event_type": "ransomware",
+  "annual_revenue": 250000000,
+  "records_compromised": 40000,
+  "outage_hours": 120,
+  "revenue_dependency": 0.8,
+  "contribution_margin": 0.35,
+  "ransom_demand": 2500000,
+  "pay_ransom": false,
+  "regulatory_defense": 150000,
+  "third_party_claims": 300000
+}

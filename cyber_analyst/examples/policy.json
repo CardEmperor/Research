@@ -1,0 +1,20 @@
+{
+  "_note": "Illustrative policy terms. Real wordings differ; check the policy.",
+  "aggregate_limit": 5000000,
+  "retention": 100000,
+  "sections": {
+    "incident_response": {"sublimit": null},
+    "notification_costs": {"sublimit": 1000000},
+    "business_interruption": {"sublimit": 3000000, "waiting_period_hours": 10,
+                              "triggers": ["security_failure"]},
+    "dependent_business_interruption": {"sublimit": 500000, "waiting_period_hours": 12,
+                                        "triggers": ["security_failure"]},
+    "data_restoration": {"sublimit": 1000000},
+    "cyber_extortion": {"sublimit": 2000000, "coinsurance": 0.2},
+    "funds_transfer_fraud": {"sublimit": 250000},
+    "regulatory": {"sublimit": 1000000, "fines_insurable": true},
+    "pci": {"sublimit": 500000},
+    "privacy_liability": {"sublimit": null}
+  },
+  "exclusions": {"state_backed_attack": true, "infrastructure_failure": true}
+}
