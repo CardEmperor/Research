@@ -1,0 +1,7 @@
+# Python bytecode and test caches
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Audit logs written by the cyber analyst agent
+cyber_analyst_runs/

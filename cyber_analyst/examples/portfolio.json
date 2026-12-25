@@ -1,0 +1,1693 @@
+{
+ "description": "Synthetic portfolio with fictional providers, for teaching. Not real exposures.",
+ "insureds": [
+  {
+   "id": "INS-001",
+   "industry": "retail",
+   "revenue": 60100000.0,
+   "limit": 2000000.0,
+   "retention": 25000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": true,
+   "dbi_sublimit": 1000000.0,
+   "system_failure_covered": true,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudC",
+     "revenue_dependency": 0.77
+    },
+    "email": {
+     "vendor": "EmailSuite-X",
+     "revenue_dependency": 0.1
+    },
+    "managed_service_provider": {
+     "vendor": "MSP-1",
+     "revenue_dependency": 0.71
+    }
+   }
+  },
+  {
+   "id": "INS-002",
+   "industry": "professional_services",
+   "revenue": 66700000.0,
+   "limit": 2000000.0,
+   "retention": 25000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": true,
+   "dbi_sublimit": 1000000.0,
+   "system_failure_covered": true,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudA:region-2",
+     "revenue_dependency": 0.6
+    },
+    "email": {
+     "vendor": "EmailSuite-X",
+     "revenue_dependency": 0.2
+    },
+    "endpoint_security": {
+     "vendor": "EDR-2",
+     "revenue_dependency": 0.81
+    },
+    "file_transfer": {
+     "vendor": "FileTransfer-Z",
+     "revenue_dependency": 0.09
+    }
+   }
+  },
+  {
+   "id": "INS-003",
+   "industry": "technology",
+   "revenue": 70200000.0,
+   "limit": 2000000.0,
+   "retention": 25000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": true,
+   "dbi_sublimit": 1000000.0,
+   "system_failure_covered": true,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudA:region-2",
+     "revenue_dependency": 0.58
+    },
+    "email": {
+     "vendor": "EmailSuite-Y",
+     "revenue_dependency": 0.14
+    },
+    "endpoint_security": {
+     "vendor": "EDR-2",
+     "revenue_dependency": 0.75
+    },
+    "managed_service_provider": {
+     "vendor": "MSP-2",
+     "revenue_dependency": 0.31
+    },
+    "file_transfer": {
+     "vendor": "FileTransfer-Z",
+     "revenue_dependency": 0.22
+    }
+   }
+  },
+  {
+   "id": "INS-004",
+   "industry": "healthcare",
+   "revenue": 145300000.0,
+   "limit": 5000000.0,
+   "retention": 100000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": true,
+   "dbi_sublimit": 2500000.0,
+   "system_failure_covered": false,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudA:region-1",
+     "revenue_dependency": 0.46
+    },
+    "email": {
+     "vendor": "EmailSuite-Y",
+     "revenue_dependency": 0.13
+    }
+   }
+  },
+  {
+   "id": "INS-005",
+   "industry": "financial_services",
+   "revenue": 67600000.0,
+   "limit": 2000000.0,
+   "retention": 25000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": true,
+   "dbi_sublimit": 1000000.0,
+   "system_failure_covered": false,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudC",
+     "revenue_dependency": 0.52
+    },
+    "email": {
+     "vendor": "EmailSuite-X",
+     "revenue_dependency": 0.06
+    },
+    "endpoint_security": {
+     "vendor": "EDR-1",
+     "revenue_dependency": 0.66
+    },
+    "managed_service_provider": {
+     "vendor": "MSP-1",
+     "revenue_dependency": 0.71
+    }
+   }
+  },
+  {
+   "id": "INS-006",
+   "industry": "technology",
+   "revenue": 73500000.0,
+   "limit": 2000000.0,
+   "retention": 25000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": true,
+   "dbi_sublimit": 1000000.0,
+   "system_failure_covered": false,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudB:region-1",
+     "revenue_dependency": 0.39
+    },
+    "email": {
+     "vendor": "EmailSuite-X",
+     "revenue_dependency": 0.09
+    },
+    "endpoint_security": {
+     "vendor": "EDR-1",
+     "revenue_dependency": 0.55
+    },
+    "file_transfer": {
+     "vendor": "FileTransfer-Z",
+     "revenue_dependency": 0.22
+    }
+   }
+  },
+  {
+   "id": "INS-007",
+   "industry": "retail",
+   "revenue": 37800000.0,
+   "limit": 2000000.0,
+   "retention": 25000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": false,
+   "dbi_sublimit": 1000000.0,
+   "system_failure_covered": false,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudA:region-1",
+     "revenue_dependency": 0.81
+    },
+    "email": {
+     "vendor": "EmailSuite-Y",
+     "revenue_dependency": 0.19
+    },
+    "endpoint_security": {
+     "vendor": "EDR-2",
+     "revenue_dependency": 0.57
+    },
+    "managed_service_provider": {
+     "vendor": "MSP-1",
+     "revenue_dependency": 0.76
+    }
+   }
+  },
+  {
+   "id": "INS-008",
+   "industry": "healthcare",
+   "revenue": 19700000.0,
+   "limit": 1000000.0,
+   "retention": 25000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": true,
+   "dbi_sublimit": 500000.0,
+   "system_failure_covered": false,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudA:region-1",
+     "revenue_dependency": 0.55
+    },
+    "email": {
+     "vendor": "EmailSuite-X",
+     "revenue_dependency": 0.06
+    }
+   }
+  },
+  {
+   "id": "INS-009",
+   "industry": "financial_services",
+   "revenue": 107500000.0,
+   "limit": 5000000.0,
+   "retention": 100000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": true,
+   "dbi_sublimit": 2500000.0,
+   "system_failure_covered": false,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudA:region-1",
+     "revenue_dependency": 0.32
+    },
+    "email": {
+     "vendor": "EmailSuite-X",
+     "revenue_dependency": 0.2
+    },
+    "endpoint_security": {
+     "vendor": "EDR-2",
+     "revenue_dependency": 0.71
+    }
+   }
+  },
+  {
+   "id": "INS-010",
+   "industry": "manufacturing",
+   "revenue": 98200000.0,
+   "limit": 2000000.0,
+   "retention": 25000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": true,
+   "dbi_sublimit": 1000000.0,
+   "system_failure_covered": false,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudA:region-2",
+     "revenue_dependency": 0.76
+    },
+    "email": {
+     "vendor": "EmailSuite-Y",
+     "revenue_dependency": 0.07
+    },
+    "managed_service_provider": {
+     "vendor": "MSP-1",
+     "revenue_dependency": 0.68
+    }
+   }
+  },
+  {
+   "id": "INS-011",
+   "industry": "manufacturing",
+   "revenue": 158600000.0,
+   "limit": 5000000.0,
+   "retention": 100000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": true,
+   "dbi_sublimit": 2500000.0,
+   "system_failure_covered": true,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudA:region-1",
+     "revenue_dependency": 0.68
+    },
+    "email": {
+     "vendor": "EmailSuite-Y",
+     "revenue_dependency": 0.13
+    },
+    "endpoint_security": {
+     "vendor": "EDR-2",
+     "revenue_dependency": 0.61
+    },
+    "managed_service_provider": {
+     "vendor": "MSP-1",
+     "revenue_dependency": 0.48
+    },
+    "file_transfer": {
+     "vendor": "FileTransfer-Z",
+     "revenue_dependency": 0.14
+    }
+   }
+  },
+  {
+   "id": "INS-012",
+   "industry": "technology",
+   "revenue": 68400000.0,
+   "limit": 2000000.0,
+   "retention": 25000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": true,
+   "dbi_sublimit": 1000000.0,
+   "system_failure_covered": false,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "email": {
+     "vendor": "EmailSuite-X",
+     "revenue_dependency": 0.2
+    },
+    "endpoint_security": {
+     "vendor": "EDR-2",
+     "revenue_dependency": 0.76
+    }
+   }
+  },
+  {
+   "id": "INS-013",
+   "industry": "manufacturing",
+   "revenue": 57000000.0,
+   "limit": 2000000.0,
+   "retention": 25000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": true,
+   "dbi_sublimit": 1000000.0,
+   "system_failure_covered": false,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudA:region-2",
+     "revenue_dependency": 0.85
+    },
+    "email": {
+     "vendor": "EmailSuite-X",
+     "revenue_dependency": 0.11
+    },
+    "endpoint_security": {
+     "vendor": "EDR-2",
+     "revenue_dependency": 0.98
+    },
+    "managed_service_provider": {
+     "vendor": "MSP-2",
+     "revenue_dependency": 0.7
+    }
+   }
+  },
+  {
+   "id": "INS-014",
+   "industry": "education",
+   "revenue": 41200000.0,
+   "limit": 2000000.0,
+   "retention": 25000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": true,
+   "dbi_sublimit": 1000000.0,
+   "system_failure_covered": false,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudA:region-1",
+     "revenue_dependency": 0.42
+    },
+    "email": {
+     "vendor": "EmailSuite-X",
+     "revenue_dependency": 0.08
+    },
+    "file_transfer": {
+     "vendor": "FileTransfer-Z",
+     "revenue_dependency": 0.2
+    }
+   }
+  },
+  {
+   "id": "INS-015",
+   "industry": "financial_services",
+   "revenue": 48700000.0,
+   "limit": 2000000.0,
+   "retention": 25000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": false,
+   "dbi_sublimit": 1000000.0,
+   "system_failure_covered": true,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudA:region-1",
+     "revenue_dependency": 0.88
+    },
+    "email": {
+     "vendor": "EmailSuite-X",
+     "revenue_dependency": 0.14
+    },
+    "endpoint_security": {
+     "vendor": "EDR-2",
+     "revenue_dependency": 0.59
+    },
+    "managed_service_provider": {
+     "vendor": "MSP-1",
+     "revenue_dependency": 0.51
+    }
+   }
+  },
+  {
+   "id": "INS-016",
+   "industry": "education",
+   "revenue": 36100000.0,
+   "limit": 2000000.0,
+   "retention": 25000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": true,
+   "dbi_sublimit": 1000000.0,
+   "system_failure_covered": true,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudC",
+     "revenue_dependency": 0.83
+    },
+    "email": {
+     "vendor": "EmailSuite-X",
+     "revenue_dependency": 0.19
+    },
+    "endpoint_security": {
+     "vendor": "EDR-1",
+     "revenue_dependency": 0.52
+    },
+    "managed_service_provider": {
+     "vendor": "MSP-1",
+     "revenue_dependency": 0.43
+    },
+    "file_transfer": {
+     "vendor": "FileTransfer-Z",
+     "revenue_dependency": 0.1
+    }
+   }
+  },
+  {
+   "id": "INS-017",
+   "industry": "professional_services",
+   "revenue": 15100000.0,
+   "limit": 1000000.0,
+   "retention": 25000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": true,
+   "dbi_sublimit": 500000.0,
+   "system_failure_covered": true,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudA:region-1",
+     "revenue_dependency": 0.71
+    },
+    "email": {
+     "vendor": "EmailSuite-X",
+     "revenue_dependency": 0.1
+    }
+   }
+  },
+  {
+   "id": "INS-018",
+   "industry": "financial_services",
+   "revenue": 142000000.0,
+   "limit": 5000000.0,
+   "retention": 100000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": false,
+   "dbi_sublimit": 2500000.0,
+   "system_failure_covered": true,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudA:region-1",
+     "revenue_dependency": 0.78
+    },
+    "email": {
+     "vendor": "EmailSuite-Y",
+     "revenue_dependency": 0.18
+    },
+    "endpoint_security": {
+     "vendor": "EDR-1",
+     "revenue_dependency": 0.67
+    },
+    "managed_service_provider": {
+     "vendor": "MSP-2",
+     "revenue_dependency": 0.36
+    }
+   }
+  },
+  {
+   "id": "INS-019",
+   "industry": "education",
+   "revenue": 7300000.0,
+   "limit": 1000000.0,
+   "retention": 25000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": true,
+   "dbi_sublimit": 500000.0,
+   "system_failure_covered": false,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudB:region-1",
+     "revenue_dependency": 0.38
+    },
+    "email": {
+     "vendor": "EmailSuite-Y",
+     "revenue_dependency": 0.18
+    },
+    "endpoint_security": {
+     "vendor": "EDR-1",
+     "revenue_dependency": 0.79
+    }
+   }
+  },
+  {
+   "id": "INS-020",
+   "industry": "retail",
+   "revenue": 90100000.0,
+   "limit": 2000000.0,
+   "retention": 25000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": true,
+   "dbi_sublimit": 1000000.0,
+   "system_failure_covered": false,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudC",
+     "revenue_dependency": 0.5
+    },
+    "email": {
+     "vendor": "EmailSuite-Y",
+     "revenue_dependency": 0.18
+    },
+    "managed_service_provider": {
+     "vendor": "MSP-1",
+     "revenue_dependency": 0.31
+    }
+   }
+  },
+  {
+   "id": "INS-021",
+   "industry": "professional_services",
+   "revenue": 145800000.0,
+   "limit": 5000000.0,
+   "retention": 100000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": true,
+   "dbi_sublimit": 2500000.0,
+   "system_failure_covered": false,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudA:region-1",
+     "revenue_dependency": 0.45
+    },
+    "email": {
+     "vendor": "EmailSuite-X",
+     "revenue_dependency": 0.15
+    },
+    "endpoint_security": {
+     "vendor": "EDR-1",
+     "revenue_dependency": 0.69
+    },
+    "managed_service_provider": {
+     "vendor": "MSP-1",
+     "revenue_dependency": 0.63
+    }
+   }
+  },
+  {
+   "id": "INS-022",
+   "industry": "manufacturing",
+   "revenue": 8400000.0,
+   "limit": 1000000.0,
+   "retention": 25000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": true,
+   "dbi_sublimit": 500000.0,
+   "system_failure_covered": true,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudA:region-1",
+     "revenue_dependency": 0.5
+    },
+    "email": {
+     "vendor": "EmailSuite-X",
+     "revenue_dependency": 0.06
+    },
+    "endpoint_security": {
+     "vendor": "EDR-2",
+     "revenue_dependency": 0.79
+    },
+    "managed_service_provider": {
+     "vendor": "MSP-2",
+     "revenue_dependency": 0.34
+    }
+   }
+  },
+  {
+   "id": "INS-023",
+   "industry": "healthcare",
+   "revenue": 62300000.0,
+   "limit": 2000000.0,
+   "retention": 25000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": true,
+   "dbi_sublimit": 1000000.0,
+   "system_failure_covered": false,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudA:region-1",
+     "revenue_dependency": 0.84
+    },
+    "email": {
+     "vendor": "EmailSuite-X",
+     "revenue_dependency": 0.1
+    },
+    "file_transfer": {
+     "vendor": "FileTransfer-Z",
+     "revenue_dependency": 0.16
+    }
+   }
+  },
+  {
+   "id": "INS-024",
+   "industry": "technology",
+   "revenue": 335700000.0,
+   "limit": 5000000.0,
+   "retention": 100000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": true,
+   "dbi_sublimit": 2500000.0,
+   "system_failure_covered": true,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudB:region-1",
+     "revenue_dependency": 0.77
+    },
+    "email": {
+     "vendor": "EmailSuite-Y",
+     "revenue_dependency": 0.15
+    },
+    "endpoint_security": {
+     "vendor": "EDR-1",
+     "revenue_dependency": 0.53
+    }
+   }
+  },
+  {
+   "id": "INS-025",
+   "industry": "financial_services",
+   "revenue": 50200000.0,
+   "limit": 2000000.0,
+   "retention": 25000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": false,
+   "dbi_sublimit": 1000000.0,
+   "system_failure_covered": false,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudB:region-1",
+     "revenue_dependency": 0.84
+    },
+    "email": {
+     "vendor": "EmailSuite-X",
+     "revenue_dependency": 0.08
+    },
+    "endpoint_security": {
+     "vendor": "EDR-2",
+     "revenue_dependency": 0.82
+    }
+   }
+  },
+  {
+   "id": "INS-026",
+   "industry": "technology",
+   "revenue": 67000000.0,
+   "limit": 2000000.0,
+   "retention": 25000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": true,
+   "dbi_sublimit": 1000000.0,
+   "system_failure_covered": false,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudB:region-1",
+     "revenue_dependency": 0.41
+    },
+    "email": {
+     "vendor": "EmailSuite-Y",
+     "revenue_dependency": 0.16
+    },
+    "endpoint_security": {
+     "vendor": "EDR-2",
+     "revenue_dependency": 0.72
+    }
+   }
+  },
+  {
+   "id": "INS-027",
+   "industry": "education",
+   "revenue": 99600000.0,
+   "limit": 2000000.0,
+   "retention": 25000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": false,
+   "dbi_sublimit": 1000000.0,
+   "system_failure_covered": false,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudA:region-1",
+     "revenue_dependency": 0.63
+    },
+    "email": {
+     "vendor": "EmailSuite-Y",
+     "revenue_dependency": 0.11
+    }
+   }
+  },
+  {
+   "id": "INS-028",
+   "industry": "retail",
+   "revenue": 47400000.0,
+   "limit": 2000000.0,
+   "retention": 25000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": true,
+   "dbi_sublimit": 1000000.0,
+   "system_failure_covered": false,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudB:region-1",
+     "revenue_dependency": 0.8
+    },
+    "email": {
+     "vendor": "EmailSuite-Y",
+     "revenue_dependency": 0.07
+    },
+    "endpoint_security": {
+     "vendor": "EDR-1",
+     "revenue_dependency": 0.99
+    },
+    "managed_service_provider": {
+     "vendor": "MSP-1",
+     "revenue_dependency": 0.39
+    }
+   }
+  },
+  {
+   "id": "INS-029",
+   "industry": "professional_services",
+   "revenue": 22200000.0,
+   "limit": 1000000.0,
+   "retention": 25000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": true,
+   "dbi_sublimit": 500000.0,
+   "system_failure_covered": true,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "email": {
+     "vendor": "EmailSuite-X",
+     "revenue_dependency": 0.17
+    },
+    "endpoint_security": {
+     "vendor": "EDR-1",
+     "revenue_dependency": 0.74
+    },
+    "managed_service_provider": {
+     "vendor": "MSP-1",
+     "revenue_dependency": 0.46
+    }
+   }
+  },
+  {
+   "id": "INS-030",
+   "industry": "education",
+   "revenue": 275500000.0,
+   "limit": 5000000.0,
+   "retention": 100000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": false,
+   "dbi_sublimit": 2500000.0,
+   "system_failure_covered": false,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudC",
+     "revenue_dependency": 0.85
+    },
+    "email": {
+     "vendor": "EmailSuite-X",
+     "revenue_dependency": 0.11
+    },
+    "endpoint_security": {
+     "vendor": "EDR-1",
+     "revenue_dependency": 0.56
+    },
+    "managed_service_provider": {
+     "vendor": "MSP-1",
+     "revenue_dependency": 0.55
+    },
+    "file_transfer": {
+     "vendor": "FileTransfer-Z",
+     "revenue_dependency": 0.09
+    }
+   }
+  },
+  {
+   "id": "INS-031",
+   "industry": "technology",
+   "revenue": 36200000.0,
+   "limit": 2000000.0,
+   "retention": 25000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": false,
+   "dbi_sublimit": 1000000.0,
+   "system_failure_covered": true,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudB:region-1",
+     "revenue_dependency": 0.46
+    },
+    "email": {
+     "vendor": "EmailSuite-X",
+     "revenue_dependency": 0.09
+    },
+    "endpoint_security": {
+     "vendor": "EDR-2",
+     "revenue_dependency": 0.81
+    }
+   }
+  },
+  {
+   "id": "INS-032",
+   "industry": "education",
+   "revenue": 63400000.0,
+   "limit": 2000000.0,
+   "retention": 25000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": false,
+   "dbi_sublimit": 1000000.0,
+   "system_failure_covered": true,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudA:region-1",
+     "revenue_dependency": 0.89
+    },
+    "email": {
+     "vendor": "EmailSuite-Y",
+     "revenue_dependency": 0.08
+    },
+    "managed_service_provider": {
+     "vendor": "MSP-2",
+     "revenue_dependency": 0.55
+    }
+   }
+  },
+  {
+   "id": "INS-033",
+   "industry": "technology",
+   "revenue": 113400000.0,
+   "limit": 5000000.0,
+   "retention": 100000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": false,
+   "dbi_sublimit": 2500000.0,
+   "system_failure_covered": false,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudB:region-1",
+     "revenue_dependency": 0.34
+    },
+    "email": {
+     "vendor": "EmailSuite-X",
+     "revenue_dependency": 0.12
+    }
+   }
+  },
+  {
+   "id": "INS-034",
+   "industry": "education",
+   "revenue": 173600000.0,
+   "limit": 5000000.0,
+   "retention": 100000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": false,
+   "dbi_sublimit": 2500000.0,
+   "system_failure_covered": true,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudB:region-1",
+     "revenue_dependency": 0.48
+    },
+    "email": {
+     "vendor": "EmailSuite-X",
+     "revenue_dependency": 0.16
+    },
+    "endpoint_security": {
+     "vendor": "EDR-1",
+     "revenue_dependency": 0.96
+    }
+   }
+  },
+  {
+   "id": "INS-035",
+   "industry": "education",
+   "revenue": 74500000.0,
+   "limit": 2000000.0,
+   "retention": 25000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": true,
+   "dbi_sublimit": 1000000.0,
+   "system_failure_covered": false,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudA:region-1",
+     "revenue_dependency": 0.88
+    },
+    "email": {
+     "vendor": "EmailSuite-X",
+     "revenue_dependency": 0.17
+    },
+    "endpoint_security": {
+     "vendor": "EDR-1",
+     "revenue_dependency": 0.9
+    }
+   }
+  },
+  {
+   "id": "INS-036",
+   "industry": "technology",
+   "revenue": 95400000.0,
+   "limit": 2000000.0,
+   "retention": 25000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": true,
+   "dbi_sublimit": 1000000.0,
+   "system_failure_covered": false,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudC",
+     "revenue_dependency": 0.5
+    },
+    "email": {
+     "vendor": "EmailSuite-X",
+     "revenue_dependency": 0.08
+    },
+    "endpoint_security": {
+     "vendor": "EDR-2",
+     "revenue_dependency": 0.88
+    },
+    "managed_service_provider": {
+     "vendor": "MSP-1",
+     "revenue_dependency": 0.66
+    },
+    "file_transfer": {
+     "vendor": "FileTransfer-Z",
+     "revenue_dependency": 0.29
+    }
+   }
+  },
+  {
+   "id": "INS-037",
+   "industry": "retail",
+   "revenue": 11300000.0,
+   "limit": 1000000.0,
+   "retention": 25000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": true,
+   "dbi_sublimit": 500000.0,
+   "system_failure_covered": false,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudA:region-2",
+     "revenue_dependency": 0.74
+    },
+    "email": {
+     "vendor": "EmailSuite-X",
+     "revenue_dependency": 0.13
+    },
+    "endpoint_security": {
+     "vendor": "EDR-2",
+     "revenue_dependency": 0.97
+    },
+    "managed_service_provider": {
+     "vendor": "MSP-1",
+     "revenue_dependency": 0.53
+    }
+   }
+  },
+  {
+   "id": "INS-038",
+   "industry": "professional_services",
+   "revenue": 21500000.0,
+   "limit": 1000000.0,
+   "retention": 25000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": true,
+   "dbi_sublimit": 500000.0,
+   "system_failure_covered": false,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudA:region-1",
+     "revenue_dependency": 0.83
+    },
+    "email": {
+     "vendor": "EmailSuite-X",
+     "revenue_dependency": 0.12
+    },
+    "endpoint_security": {
+     "vendor": "EDR-2",
+     "revenue_dependency": 0.85
+    }
+   }
+  },
+  {
+   "id": "INS-039",
+   "industry": "retail",
+   "revenue": 27500000.0,
+   "limit": 2000000.0,
+   "retention": 25000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": true,
+   "dbi_sublimit": 1000000.0,
+   "system_failure_covered": true,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudB:region-1",
+     "revenue_dependency": 0.69
+    },
+    "email": {
+     "vendor": "EmailSuite-X",
+     "revenue_dependency": 0.13
+    },
+    "endpoint_security": {
+     "vendor": "EDR-1",
+     "revenue_dependency": 0.87
+    }
+   }
+  },
+  {
+   "id": "INS-040",
+   "industry": "education",
+   "revenue": 24200000.0,
+   "limit": 1000000.0,
+   "retention": 25000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": true,
+   "dbi_sublimit": 500000.0,
+   "system_failure_covered": false,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudA:region-1",
+     "revenue_dependency": 0.81
+    },
+    "email": {
+     "vendor": "EmailSuite-Y",
+     "revenue_dependency": 0.12
+    },
+    "endpoint_security": {
+     "vendor": "EDR-2",
+     "revenue_dependency": 0.52
+    }
+   }
+  },
+  {
+   "id": "INS-041",
+   "industry": "professional_services",
+   "revenue": 28500000.0,
+   "limit": 2000000.0,
+   "retention": 25000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": true,
+   "dbi_sublimit": 1000000.0,
+   "system_failure_covered": true,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudB:region-1",
+     "revenue_dependency": 0.65
+    },
+    "email": {
+     "vendor": "EmailSuite-X",
+     "revenue_dependency": 0.08
+    },
+    "endpoint_security": {
+     "vendor": "EDR-1",
+     "revenue_dependency": 0.65
+    }
+   }
+  },
+  {
+   "id": "INS-042",
+   "industry": "manufacturing",
+   "revenue": 385900000.0,
+   "limit": 5000000.0,
+   "retention": 100000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": true,
+   "dbi_sublimit": 2500000.0,
+   "system_failure_covered": false,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "email": {
+     "vendor": "EmailSuite-Y",
+     "revenue_dependency": 0.11
+    },
+    "endpoint_security": {
+     "vendor": "EDR-1",
+     "revenue_dependency": 0.94
+    }
+   }
+  },
+  {
+   "id": "INS-043",
+   "industry": "financial_services",
+   "revenue": 16900000.0,
+   "limit": 1000000.0,
+   "retention": 25000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": true,
+   "dbi_sublimit": 500000.0,
+   "system_failure_covered": false,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudA:region-2",
+     "revenue_dependency": 0.42
+    },
+    "email": {
+     "vendor": "EmailSuite-X",
+     "revenue_dependency": 0.17
+    }
+   }
+  },
+  {
+   "id": "INS-044",
+   "industry": "professional_services",
+   "revenue": 20500000.0,
+   "limit": 1000000.0,
+   "retention": 25000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": true,
+   "dbi_sublimit": 500000.0,
+   "system_failure_covered": false,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudA:region-1",
+     "revenue_dependency": 0.72
+    },
+    "email": {
+     "vendor": "EmailSuite-Y",
+     "revenue_dependency": 0.06
+    },
+    "endpoint_security": {
+     "vendor": "EDR-2",
+     "revenue_dependency": 0.91
+    },
+    "file_transfer": {
+     "vendor": "FileTransfer-Z",
+     "revenue_dependency": 0.22
+    }
+   }
+  },
+  {
+   "id": "INS-045",
+   "industry": "technology",
+   "revenue": 58200000.0,
+   "limit": 2000000.0,
+   "retention": 25000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": true,
+   "dbi_sublimit": 1000000.0,
+   "system_failure_covered": true,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudB:region-1",
+     "revenue_dependency": 0.45
+    },
+    "email": {
+     "vendor": "EmailSuite-X",
+     "revenue_dependency": 0.13
+    },
+    "endpoint_security": {
+     "vendor": "EDR-2",
+     "revenue_dependency": 0.6
+    }
+   }
+  },
+  {
+   "id": "INS-046",
+   "industry": "manufacturing",
+   "revenue": 28600000.0,
+   "limit": 2000000.0,
+   "retention": 25000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": true,
+   "dbi_sublimit": 1000000.0,
+   "system_failure_covered": false,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudB:region-1",
+     "revenue_dependency": 0.73
+    },
+    "email": {
+     "vendor": "EmailSuite-X",
+     "revenue_dependency": 0.07
+    },
+    "endpoint_security": {
+     "vendor": "EDR-1",
+     "revenue_dependency": 0.88
+    }
+   }
+  },
+  {
+   "id": "INS-047",
+   "industry": "professional_services",
+   "revenue": 75800000.0,
+   "limit": 2000000.0,
+   "retention": 25000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": true,
+   "dbi_sublimit": 1000000.0,
+   "system_failure_covered": true,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudB:region-1",
+     "revenue_dependency": 0.51
+    },
+    "email": {
+     "vendor": "EmailSuite-X",
+     "revenue_dependency": 0.12
+    },
+    "endpoint_security": {
+     "vendor": "EDR-2",
+     "revenue_dependency": 0.57
+    }
+   }
+  },
+  {
+   "id": "INS-048",
+   "industry": "retail",
+   "revenue": 41300000.0,
+   "limit": 2000000.0,
+   "retention": 25000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": false,
+   "dbi_sublimit": 1000000.0,
+   "system_failure_covered": true,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "email": {
+     "vendor": "EmailSuite-X",
+     "revenue_dependency": 0.08
+    },
+    "endpoint_security": {
+     "vendor": "EDR-1",
+     "revenue_dependency": 0.74
+    },
+    "managed_service_provider": {
+     "vendor": "MSP-1",
+     "revenue_dependency": 0.53
+    },
+    "file_transfer": {
+     "vendor": "FileTransfer-Z",
+     "revenue_dependency": 0.12
+    }
+   }
+  },
+  {
+   "id": "INS-049",
+   "industry": "manufacturing",
+   "revenue": 11400000.0,
+   "limit": 1000000.0,
+   "retention": 25000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": true,
+   "dbi_sublimit": 500000.0,
+   "system_failure_covered": false,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudA:region-2",
+     "revenue_dependency": 0.55
+    },
+    "email": {
+     "vendor": "EmailSuite-Y",
+     "revenue_dependency": 0.07
+    }
+   }
+  },
+  {
+   "id": "INS-050",
+   "industry": "retail",
+   "revenue": 102700000.0,
+   "limit": 5000000.0,
+   "retention": 100000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": false,
+   "dbi_sublimit": 2500000.0,
+   "system_failure_covered": false,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudA:region-1",
+     "revenue_dependency": 0.87
+    },
+    "email": {
+     "vendor": "EmailSuite-Y",
+     "revenue_dependency": 0.07
+    },
+    "endpoint_security": {
+     "vendor": "EDR-1",
+     "revenue_dependency": 0.52
+    }
+   }
+  },
+  {
+   "id": "INS-051",
+   "industry": "financial_services",
+   "revenue": 31800000.0,
+   "limit": 2000000.0,
+   "retention": 25000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": false,
+   "dbi_sublimit": 1000000.0,
+   "system_failure_covered": false,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudB:region-1",
+     "revenue_dependency": 0.64
+    },
+    "email": {
+     "vendor": "EmailSuite-Y",
+     "revenue_dependency": 0.14
+    },
+    "endpoint_security": {
+     "vendor": "EDR-1",
+     "revenue_dependency": 0.76
+    },
+    "managed_service_provider": {
+     "vendor": "MSP-1",
+     "revenue_dependency": 0.66
+    }
+   }
+  },
+  {
+   "id": "INS-052",
+   "industry": "manufacturing",
+   "revenue": 162300000.0,
+   "limit": 5000000.0,
+   "retention": 100000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": false,
+   "dbi_sublimit": 2500000.0,
+   "system_failure_covered": false,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudA:region-1",
+     "revenue_dependency": 0.38
+    },
+    "email": {
+     "vendor": "EmailSuite-X",
+     "revenue_dependency": 0.1
+    },
+    "endpoint_security": {
+     "vendor": "EDR-1",
+     "revenue_dependency": 0.96
+    },
+    "managed_service_provider": {
+     "vendor": "MSP-2",
+     "revenue_dependency": 0.75
+    }
+   }
+  },
+  {
+   "id": "INS-053",
+   "industry": "education",
+   "revenue": 56800000.0,
+   "limit": 2000000.0,
+   "retention": 25000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": true,
+   "dbi_sublimit": 1000000.0,
+   "system_failure_covered": false,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudB:region-1",
+     "revenue_dependency": 0.45
+    },
+    "email": {
+     "vendor": "EmailSuite-X",
+     "revenue_dependency": 0.17
+    },
+    "endpoint_security": {
+     "vendor": "EDR-2",
+     "revenue_dependency": 0.61
+    },
+    "managed_service_provider": {
+     "vendor": "MSP-2",
+     "revenue_dependency": 0.77
+    }
+   }
+  },
+  {
+   "id": "INS-054",
+   "industry": "financial_services",
+   "revenue": 3800000.0,
+   "limit": 1000000.0,
+   "retention": 25000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": true,
+   "dbi_sublimit": 500000.0,
+   "system_failure_covered": false,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudA:region-2",
+     "revenue_dependency": 0.32
+    },
+    "email": {
+     "vendor": "EmailSuite-X",
+     "revenue_dependency": 0.18
+    },
+    "endpoint_security": {
+     "vendor": "EDR-1",
+     "revenue_dependency": 0.64
+    }
+   }
+  },
+  {
+   "id": "INS-055",
+   "industry": "healthcare",
+   "revenue": 148500000.0,
+   "limit": 5000000.0,
+   "retention": 100000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": true,
+   "dbi_sublimit": 2500000.0,
+   "system_failure_covered": false,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudC",
+     "revenue_dependency": 0.48
+    },
+    "email": {
+     "vendor": "EmailSuite-Y",
+     "revenue_dependency": 0.15
+    },
+    "endpoint_security": {
+     "vendor": "EDR-2",
+     "revenue_dependency": 0.69
+    }
+   }
+  },
+  {
+   "id": "INS-056",
+   "industry": "manufacturing",
+   "revenue": 170600000.0,
+   "limit": 5000000.0,
+   "retention": 100000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": true,
+   "dbi_sublimit": 2500000.0,
+   "system_failure_covered": true,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudA:region-1",
+     "revenue_dependency": 0.74
+    },
+    "email": {
+     "vendor": "EmailSuite-X",
+     "revenue_dependency": 0.12
+    }
+   }
+  },
+  {
+   "id": "INS-057",
+   "industry": "retail",
+   "revenue": 167900000.0,
+   "limit": 5000000.0,
+   "retention": 100000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": true,
+   "dbi_sublimit": 2500000.0,
+   "system_failure_covered": true,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudA:region-1",
+     "revenue_dependency": 0.4
+    },
+    "email": {
+     "vendor": "EmailSuite-X",
+     "revenue_dependency": 0.12
+    },
+    "endpoint_security": {
+     "vendor": "EDR-1",
+     "revenue_dependency": 0.87
+    }
+   }
+  },
+  {
+   "id": "INS-058",
+   "industry": "financial_services",
+   "revenue": 149900000.0,
+   "limit": 5000000.0,
+   "retention": 100000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": false,
+   "dbi_sublimit": 2500000.0,
+   "system_failure_covered": true,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudC",
+     "revenue_dependency": 0.34
+    },
+    "email": {
+     "vendor": "EmailSuite-X",
+     "revenue_dependency": 0.18
+    },
+    "managed_service_provider": {
+     "vendor": "MSP-1",
+     "revenue_dependency": 0.56
+    }
+   }
+  },
+  {
+   "id": "INS-059",
+   "industry": "retail",
+   "revenue": 67400000.0,
+   "limit": 2000000.0,
+   "retention": 25000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": false,
+   "dbi_sublimit": 1000000.0,
+   "system_failure_covered": false,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudC",
+     "revenue_dependency": 0.58
+    },
+    "email": {
+     "vendor": "EmailSuite-X",
+     "revenue_dependency": 0.2
+    },
+    "endpoint_security": {
+     "vendor": "EDR-1",
+     "revenue_dependency": 0.52
+    },
+    "file_transfer": {
+     "vendor": "FileTransfer-Z",
+     "revenue_dependency": 0.07
+    }
+   }
+  },
+  {
+   "id": "INS-060",
+   "industry": "professional_services",
+   "revenue": 41800000.0,
+   "limit": 2000000.0,
+   "retention": 25000.0,
+   "bi_waiting_period_hours": 8,
+   "dbi_waiting_period_hours": 12,
+   "dbi_covered": true,
+   "dbi_sublimit": 1000000.0,
+   "system_failure_covered": true,
+   "contribution_margin": 0.4,
+   "dependencies": {
+    "cloud": {
+     "vendor": "CloudA:region-1",
+     "revenue_dependency": 0.64
+    },
+    "email": {
+     "vendor": "EmailSuite-Y",
+     "revenue_dependency": 0.14
+    },
+    "file_transfer": {
+     "vendor": "FileTransfer-Z",
+     "revenue_dependency": 0.2
+    }
+   }
+  }
+ ]
+}

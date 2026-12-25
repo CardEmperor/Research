@@ -1,0 +1,58 @@
+{
+ "_note": "Illustrative probabilities and severities for fictional providers; not estimates for any real provider.",
+ "systemic_events": [
+  {
+   "name": "CloudA region-1 outage (about a day)",
+   "vendor": "CloudA:region-1",
+   "annual_probability": 0.04,
+   "hit_probability": 0.9,
+   "coverage": "dependent_bi",
+   "malicious": false,
+   "severity": {
+    "median_share_of_revenue": 0.004,
+    "sigma": 0.7
+   }
+  },
+  {
+   "name": "FileTransfer-Z mass exploitation",
+   "vendor": "FileTransfer-Z",
+   "annual_probability": 0.03,
+   "hit_probability": 0.4,
+   "coverage": "direct",
+   "malicious": true,
+   "severity": {
+    "median_share_of_revenue": 0.012,
+    "sigma": 1.0
+   }
+  },
+  {
+   "name": "MSP-1 ransomware through its remote management tool",
+   "vendor": "MSP-1",
+   "annual_probability": 0.02,
+   "hit_probability": 0.6,
+   "coverage": "direct",
+   "malicious": true,
+   "severity": {
+    "median_share_of_revenue": 0.02,
+    "sigma": 0.9
+   }
+  },
+  {
+   "name": "EDR-1 faulty update crashes endpoints",
+   "vendor": "EDR-1",
+   "annual_probability": 0.02,
+   "hit_probability": 0.85,
+   "coverage": "direct",
+   "malicious": false,
+   "severity": {
+    "median_share_of_revenue": 0.005,
+    "sigma": 0.8
+   }
+  }
+ ],
+ "idiosyncratic": {
+  "frequency_per_insured": 0.04,
+  "median_share_of_revenue": 0.002,
+  "sigma": 1.2
+ }
+}

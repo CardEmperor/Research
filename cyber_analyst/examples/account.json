@@ -1,0 +1,19 @@
+{
+  "_note": "Illustrative account.",
+  "revenue": 120000000,
+  "industry": "manufacturing",
+  "limit": 5000000,
+  "retention": 100000,
+  "optional_coverages": ["system_failure_bi"],
+  "controls": {
+    "mfa_remote_and_privileged": true,
+    "edr_on_all_endpoints": true,
+    "offline_backups_tested": true,
+    "incident_response_plan_tested": false,
+    "security_awareness_training": true,
+    "critical_patching_within_14_days": false,
+    "end_of_life_systems_internet_facing": false,
+    "cyber_incident_in_last_3_years": false,
+    "no_mfa_on_email": false
+  }
+}

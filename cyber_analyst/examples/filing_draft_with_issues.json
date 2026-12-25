@@ -1,0 +1,149 @@
+{
+ "_note": "A draft filing with deliberate mistakes, for practising review.",
+ "sections": {
+  "general_information": true,
+  "explanatory_memorandum": true,
+  "rate_manual": true,
+  "actuarial_memorandum": true,
+  "rating_examples": true
+ },
+ "rating_plan": {
+  "_note": "Illustrative rating plan for teaching. Factors are not market rates.",
+  "name": "Illustrative Commercial Cyber Rating Plan",
+  "reference": {
+   "limit": 1000000,
+   "retention": 25000
+  },
+  "base_premium_bands": [
+   {
+    "revenue_from": 0,
+    "revenue_to": 5000000,
+    "base_premium": 1500,
+    "rate_per_million": 250
+   },
+   {
+    "revenue_from": 5000000,
+    "revenue_to": 25000000,
+    "base_premium": 2750,
+    "rate_per_million": 180
+   },
+   {
+    "revenue_from": 25000000,
+    "revenue_to": 100000000,
+    "base_premium": 6350,
+    "rate_per_million": 120
+   },
+   {
+    "revenue_from": 100000000,
+    "revenue_to": 500000000,
+    "base_premium": 15350,
+    "rate_per_million": 80
+   },
+   {
+    "revenue_from": 500000000,
+    "revenue_to": null,
+    "base_premium": 47350,
+    "rate_per_million": 50
+   }
+  ],
+  "industry_factors": {
+   "professional_services": 1.0,
+   "manufacturing": 1.1,
+   "technology": 1.2,
+   "retail": 1.25,
+   "education": 1.35,
+   "financial_services": 1.4,
+   "healthcare": 1.6
+  },
+  "limit_factors": {
+   "1000000": 1.0,
+   "2000000": 1.65,
+   "3000000": 2.4,
+   "5000000": 2.95,
+   "10000000": 4.4
+  },
+  "retention_factors": {
+   "10000": 1.08,
+   "25000": 1.0,
+   "50000": 0.93,
+   "100000": 0.86,
+   "250000": 0.88,
+   "500000": 0.7
+  },
+  "optional_coverage_factors": {
+   "system_failure_bi": 1.07,
+   "funds_transfer_fraud_250k": 1.06,
+   "remove_cyber_extortion": 0.88
+  },
+  "schedule_rating": {
+   "max_credit": 0.25,
+   "max_debit": 0.25,
+   "factors": {
+    "mfa_remote_and_privileged": -0.08,
+    "edr_on_all_endpoints": -0.06,
+    "offline_backups_tested": -0.07,
+    "incident_response_plan_tested": -0.03,
+    "security_awareness_training": -0.02,
+    "critical_patching_within_14_days": -0.04,
+    "end_of_life_systems_internet_facing": 0.15,
+    "cyber_incident_in_last_3_years": 0.1,
+    "no_mfa_on_email": 0.12
+   },
+   "criteria": {
+    "mfa_remote_and_privileged": "MFA enforced for all remote access and all privileged accounts",
+    "edr_on_all_endpoints": "EDR deployed and monitored on at least 95% of endpoints",
+    "offline_backups_tested": "Offline or immutable backups, restore tested in the last 12 months",
+    "incident_response_plan_tested": "Written IR plan exercised in the last 12 months",
+    "security_awareness_training": "Annual training with phishing simulation",
+    "critical_patching_within_14_days": "Critical patches on internet-facing systems within 14 days, evidenced",
+    "end_of_life_systems_internet_facing": "Any unsupported system reachable from the internet",
+    "cyber_incident_in_last_3_years": "Any cyber incident with loss above the retention in 3 years"
+   }
+  },
+  "minimum_premium": 1000,
+  "rounding": 1
+ },
+ "rating_examples": [
+  {
+   "account": {
+    "_note": "Illustrative account.",
+    "revenue": 120000000,
+    "industry": "manufacturing",
+    "limit": 5000000,
+    "retention": 100000,
+    "optional_coverages": [
+     "system_failure_bi"
+    ],
+    "controls": {
+     "mfa_remote_and_privileged": true,
+     "edr_on_all_endpoints": true,
+     "offline_backups_tested": true,
+     "incident_response_plan_tested": false,
+     "security_awareness_training": true,
+     "critical_patching_within_14_days": false,
+     "end_of_life_systems_internet_facing": false,
+     "cyber_incident_in_last_3_years": false,
+     "no_mfa_on_email": false
+    }
+   },
+   "premium": 41250
+  }
+ ],
+ "actuarial": {
+  "data_sources": [
+   "company experience 2021-2024",
+   "reinsurer benchmark loss costs"
+  ],
+  "trend": "6% annual severity trend",
+  "loss_development": "reported-to-ultimate factors by maturity",
+  "indicated_change": 0.062,
+  "selected_change": 0.085,
+  "expense_provisions": {
+   "commission": 0.15,
+   "other_acquisition": 0.04,
+   "taxes_licenses_fees": 0.03,
+   "profit_contingency": 0.05,
+   "fixed_ratio": 0.06
+  }
+ }
+}

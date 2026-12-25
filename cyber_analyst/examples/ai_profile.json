@@ -1,0 +1,14 @@
+{
+  "_note": "Illustrative answers. Leave a question out if the answer is unknown.",
+  "payment_out_of_band_verification": false,
+  "deepfake_awareness_training": false,
+  "customer_facing_genai": true,
+  "ai_agents_with_system_access": true,
+  "llm_app_security_testing": false,
+  "genai_with_sensitive_data": true,
+  "ai_vendor_due_diligence": false,
+  "patch_sla_critical_days": 30,
+  "ai_generated_content_published": true,
+  "ai_inventory": false,
+  "uses_ai_for_detection": true
+}
